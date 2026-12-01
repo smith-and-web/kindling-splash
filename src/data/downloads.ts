@@ -1,6 +1,6 @@
 export const APP_VERSION = '1.4.0';
 
-const BASE_URL = 'https://github.com/smith-and-web/kindling/releases/latest/download';
+const BASE_URL = `https://github.com/smith-and-web/kindling/releases/download/v${APP_VERSION}`;
 
 /*
  * `size` is the download, measured from the v1.3.1 release assets on
