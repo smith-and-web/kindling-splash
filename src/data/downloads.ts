@@ -1,4 +1,4 @@
-export const APP_VERSION = '1.4.0';
+export const APP_VERSION = '1.4.1';
 
 const BASE_URL = `https://github.com/smith-and-web/kindling/releases/download/v${APP_VERSION}`;
 
