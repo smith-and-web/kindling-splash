@@ -3,6 +3,8 @@ import MarketingLayout from '../../layouts/MarketingLayout.astro';
 import { graph, softwareApplication } from '../../data/schema';
 import { lastCommitDay } from '../../data/lastmod.mjs';
 import FactsTable from '../../components/FactsTable.astro';
+import ProductFigure from '../../components/ProductFigure.astro';
+import draftingWithCharacterNotes from '../../assets/drafting-with-character-notes.png';
 import SmartDownloadButton from '../../components/SmartDownloadButton.svelte';
 import { APP_VERSION } from '../../data/downloads';
 
@@ -196,6 +198,13 @@ const faqStructuredData = {
       <li><strong>Export.</strong> Send the draft back as a new <code>.scriv</code> project, or update the original with a match preview, then open it in Scrivener on a Mac or Windows machine.</li>
       <li><strong>Install.</strong> <a href="/download/">Download the AppImage</a>, mark it executable, and run it. No account, and nothing to configure.</li>
     </ul>
+    <ProductFigure
+      src={draftingWithCharacterNotes}
+      alt="A scene beat and manuscript text in kindling, with Eleanor Blackwood’s character notes open beside the draft."
+      width={1440}
+    >
+      In the sample scene “On the Cliff,” the writer can check Eleanor’s notes while drafting the next beat.
+    </ProductFigure>
   </section>
 
   <!-- ===== Who it's for ===== -->
